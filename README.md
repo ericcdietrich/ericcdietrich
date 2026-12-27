@@ -1,6 +1,6 @@
 # Eric Dietrich
 
-Platform engineer in Asheville, NC. I build the tooling that other engineers depend on: Kubernetes CI/CD, deployment automation, and agent infrastructure with guardrails.
+Platform engineer in Denver, CO. I build the tooling that other engineers depend on: Kubernetes CI/CD, deployment automation, and agent infrastructure with guardrails.
 
 At work I am building a lab data miner. It joins hardware, software and network data from a test lab to find the root cause of failures, so teams can triage faster.
 
